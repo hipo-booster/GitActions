@@ -14,3 +14,12 @@ jobs:
 
       - name: Mostrar mensaje
         run: echo "¡Hola Mundo de GitHub Actions!"
+
+  list-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout código
+        uses: actions/checkout@v3
+
+      - name: Listar archivos del repositorio
+        run: ls -la
